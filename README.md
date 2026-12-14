@@ -96,6 +96,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [SzegedNER](https://rgai.inf.u-szeged.hu/node/109) 👌🚀💯 Named Entity Recognition tool for Hungarian and English
 - [DBpedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight) 👌🚀💯  DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text. [Docker image](https://hub.docker.com/r/dbpedia/dbpedia-spotlight)
 - [emBERT](https://github.com/DavidNemeskey/emBERT) 👌🚀💯 is an emtsv module for pre-trained Transformer-based models. It provides tagging models based on Hugging Face's transformers package.
+- [NYTK NER (NerKor huBERT)](https://huggingface.co/NYTK/named-entity-recognition-nerkor-hubert-hungarian) 👌🚀💯 huBERT fine-tuned for named entity recognition on the NYTK-NerKor corpus
 
 ### Pipelines with Hungarian NLP components
 
@@ -144,6 +145,9 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [poltextLAB's models](https://huggingface.co/collections/poltextlab/emotions-babel-672b54c08540c5e11ecb9983) emotion classification models using 6-label and 9-label codebooks.
 - [kmdb news classifier](https://huggingface.co/K-Monitor/kmdb_classification_hubert_v5) 👌🚀💯 Decides whether a Hungarian news article reports a corruption, public-spending or transparency case
 - [toxic-hubert](https://huggingface.co/RabidUmarell/toxic-hubert) 👌💯 Hungarian toxicity and hate-speech classifier fine-tuned from huBERT (AGPL-3.0)
+- [NYTK sentiment (HTS5 huBERT)](https://huggingface.co/NYTK/sentiment-hts5-hubert-hungarian) 👌🚀💯 Hungarian sentiment classifier fine-tuned on the HTS5 corpus
+- [Emotion RoBERTa Hungarian](https://huggingface.co/visegradmedia-emotion/Emotion_RoBERTa_hungarian6) 👌🚀💯 Six-label emotion classification for Hungarian text
+- [Qwen3.6 invoice decision LoRA](https://huggingface.co/k3dani/Qwen3.6-35B-A3B-invoice-decision-lora) 🚀💯 Hungarian invoice line → catalogue article decisions that may answer "none of these"
 
 ### OCR
 
@@ -162,6 +166,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [WebArticleCurator](https://github.com/ELTE-DH/WebArticleCurator) 👌🚀💯 News article text extraction and boilerplate removal (LGPL-3.0)
 - [Kalliopé](https://github.com/aporkolab/Kalliope) 👌🚀💯 Hungarian verse scansion, metre and rhyme-scheme analyzer with web demo, Docker image and REST API
 - [lara-hungarian-nlp](https://github.com/sedthh/lara-hungarian-nlp) 👌🚀💯 LARA is a lightweight Python NLP library for ChatBots in Hungarian.
+- [Hungarian diacritics restoration](https://huggingface.co/tssandor/hungarian-diacritics-base) 🚀💯 small and base models for restoring Hungarian diacritics ([small](https://huggingface.co/tssandor/hungarian-diacritics-small))
 
 ## Language models
 
@@ -184,6 +189,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 ### Transformer models
 
 - [`huBERT`](https://hlt.bme.hu/en/resources/hubert) Hungarian BERT base models trained on Webcorpus 2.0 and the Hungarian Wikipedia
+   - [hubert-base-cc](https://huggingface.co/SZTAKI-HLT/hubert-base-cc) the released huBERT-base checkpoint
 - [HIL* Transformer models](https://hilanco.github.io) Pretrained transformer models provided by HILANCO
 - [PULI-BERT-Large](https://huggingface.co/NYTK/PULI-BERT-Large) is a Hungarian BERT large model based on MegatronBERT
 - [Hungarian ModernBERT-base](https://huggingface.co/GaborMadarasz/ModernBERT-base-hungarian) ModernBERT-base pretrained from scratch on ~1B tokens of filtered Hungarian text, 8K context
@@ -199,6 +205,9 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [Diana Hungarian TTS](https://huggingface.co/legekka/diana-hungarian-tts-vits) Single-speaker VITS TTS trained on the KTH Hungarian speech dataset
 - [MMS TTS Hungarian](https://huggingface.co/facebook/mms-tts-hun) Hungarian checkpoint of Meta's Massively Multilingual Speech TTS
 - [Gemma-3-270M Hungarian ITN](https://huggingface.co/GaborMadarasz/gemma_3_270m_ITN_finetune_16bit) Inverse text normalization of numbers, dates and units in Hungarian ASR output
+- [wav2vec2 XLSR-53 Hungarian](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-hungarian) XLSR-53 fine-tuned on Common Voice, the most downloaded Hungarian ASR checkpoint
+- [Whisper large-v3-turbo Hungarian](https://huggingface.co/sarpba/whisper-hu-large-v3-turbo-finetuned) Whisper large-v3-turbo fine-tuned for Hungarian (MIT)
+- [BuzzASR Hungarian](https://huggingface.co/BuzzASR/hungarian) Whisper large-v3 fine-tuned for Hungarian (MIT)
 
 ### Large language models
 
@@ -223,6 +232,8 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [Racka 4B](https://huggingface.co/elte-nlp/Racka-4B) is a continually pretrained large language model designed to bridge the resource gap between Hungarian and high-resource languages ([GGUF](https://huggingface.co/elte-nlp/Racka-4B-GGUF))
 - [MangaliCa](https://huggingface.co/Obscure-Entropy/MangaliCa) is a Hungarian–English bilingual vision–language model designed for image captioning and image–text retrieval.
 - [HunMamba2-780M](https://huggingface.co/magyar-nlp-szine-java/mamba2-780-pretrained) 780M Hungarian Mamba2 language model trained on Europarl and FineWeb-HQ
+- [Qwen4-35B-A3B-hu-FP8](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-FP8) is a Hungarian fine-tune of Qwen4-35B-A3B-FP8 that closes most of the writing gap to Qwen3.6; the adapter alone is [published separately](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-LoRA)
+- [Qwen3.6-35B-A3B CJK-damped](https://huggingface.co/k3dani/Qwen3.6-35B-A3B-FP8-cjk-damped-S07) is Qwen3.6-35B-A3B-FP8 with the output head rescaled so Hungarian pipelines stop emitting Chinese characters mid-answer
 
 ### LLM benchmarks
 
@@ -237,6 +248,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [Hungarian Riddles Benchmark](https://huggingface.co/datasets/boczkakaroly/hungarian-riddles-benchmark) is a riddle-solving benchmark for Hungarian LLMs.
 - [Jina Hungarian DocQA](https://huggingface.co/datasets/jinaai/hungarian_doc_qa_beir) is a Hungarian document question answering retrieval benchmark in BEIR format.
 - [HuHotpotQA](https://huggingface.co/datasets/GaborMadarasz/HuHotpotQA_8k) 2,259 Hungarian multi-hop question answering examples with supporting facts
+- [docai-evals](https://github.com/k3net/docai-evals) reproducible Hungarian document-AI evaluations: invoice key information extraction, morphological minimal pairs, vowel harmony, verse prosody and knowledge hallucination
 
 ## Datasets
 
@@ -365,12 +377,18 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [Hungarian Conversational Speech](https://huggingface.co/datasets/SpeechDataAI/hungarian-conversational-speech) conversational Hungarian speech dataset (non-standard license)
 - [Hungarian Speech Dataset](https://huggingface.co/datasets/shunyalabs/hungarian-speech-dataset) Hungarian speech dataset (license not stated)
 - [CSS10](https://github.com/Kyubyong/css10) A Collection of Single Speaker Speech Datasets for 10 Languages including Hungarian
+- [hu-asr-benchmark-cv22-test](https://huggingface.co/datasets/sarpba/hu-asr-benchmark-cv22-test) Hungarian ASR test set built from Common Voice 22 (CC-BY-4.0)
 
 ### Other
 
 - [alpaca_hu_2k](https://huggingface.co/datasets/NYTK/alpaca_hu_2k) is the Hungarian translation of a subset of the Stanford Alpaca prompts.
 - [Hungarian synthetic OCR datasets](https://huggingface.co/datasets/GaborMadarasz/synthetic_OCR_dataset_v2) 200K+ generated Hungarian image-text pairs focused on accented characters, and a 205K-pair [MEK variant](https://huggingface.co/datasets/GaborMadarasz/synthetic_OCR_dataset_MEK) mimicking Magyar Elektronikus Könyvtár book typography
 - [gsm8k_hungarian_generated_CoT](https://huggingface.co/datasets/GaborMadarasz/gsm8k_hungarian_generated_CoT) Hungarian GSM8K with generated chain-of-thought solutions
+- [hu-decision-trap-items](https://huggingface.co/datasets/k3dani/hu-decision-trap-items) 21K synthetic Hungarian and English multiple-choice items for measuring decisions made on insufficient input
+- [hu-invoice-catalog-decisions](https://huggingface.co/datasets/k3dani/hu-invoice-catalog-decisions) synthetic Hungarian invoice lines matched to catalogue articles, with an explicit "none of these" label
+- [hu-qwen4-lora-open-subset](https://huggingface.co/datasets/k3dani/hu-qwen4-lora-open-subset) the redistributable part of the Hungarian LoRA training mix: legislation, business Wikipedia excerpts and tool-calling examples
+- [hu-general-decision-mix](https://huggingface.co/datasets/k3dani/hu-general-decision-mix) training data of a pre-registered Hungarian decision-adapter experiment that failed to generalise
+- [hungarian-diacritics-bench](https://huggingface.co/datasets/tssandor/hungarian-diacritics-bench) benchmark for Hungarian diacritics restoration
 
 ## Academy
 
