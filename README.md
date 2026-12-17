@@ -233,6 +233,9 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [MangaliCa](https://huggingface.co/Obscure-Entropy/MangaliCa) is a Hungarian–English bilingual vision–language model designed for image captioning and image–text retrieval.
 - [HunMamba2-780M](https://huggingface.co/magyar-nlp-szine-java/mamba2-780-pretrained) 780M Hungarian Mamba2 language model trained on Europarl and FineWeb-HQ
 - [Qwen4-35B-A3B-hu-FP8](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-FP8) is a Hungarian fine-tune of Qwen4-35B-A3B-FP8 that closes most of the writing gap to Qwen3.6; the adapter alone is [published separately](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-LoRA)
+- [Qwen4-35B-A3B-hu-NVFP4](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-NVFP4) is the 4-bit (NVFP4, experts only) version of the Hungarian Qwen4 fine-tune, calibrated on Hungarian text; it matches the FP8 model in blind tests and needs 12 GB less memory.
+- [Qwen4-35B-A3B-hu-GGUF](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-GGUF) is the same Hungarian Qwen4 fine-tune for llama.cpp: Q4_K_M quantized with a Hungarian importance matrix (35.5 GB).
+- [Qwen4-35B-A3B-hu-MLX-4bit](https://huggingface.co/k3dani/Qwen4-35B-A3B-hu-MLX-4bit) is the same Hungarian Qwen4 fine-tune for Apple silicon (MLX): routed experts at 4 bits, the other layers at 8 bits (33.6 GB); not yet tested on a Mac.
 - [Qwen3.6-35B-A3B CJK-damped](https://huggingface.co/k3dani/Qwen3.6-35B-A3B-FP8-cjk-damped-S07) is Qwen3.6-35B-A3B-FP8 with the output head rescaled so Hungarian pipelines stop emitting Chinese characters mid-answer
 
 ### LLM benchmarks
