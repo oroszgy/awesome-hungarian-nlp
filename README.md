@@ -167,6 +167,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 - [Kalliopé](https://github.com/aporkolab/Kalliope) 👌🚀💯 Hungarian verse scansion, metre and rhyme-scheme analyzer with web demo, Docker image and REST API
 - [lara-hungarian-nlp](https://github.com/sedthh/lara-hungarian-nlp) 👌🚀💯 LARA is a lightweight Python NLP library for ChatBots in Hungarian.
 - [Hungarian diacritics restoration](https://huggingface.co/tssandor/hungarian-diacritics-base) 🚀💯 small and base models for restoring Hungarian diacritics ([small](https://huggingface.co/tssandor/hungarian-diacritics-small))
+- [magyar-lektor](https://github.com/leoamros/magyar-lektor) 👌🚀💯 Proofreading skill for AI agents (Claude Code and other `SKILL.md` tools) that flags calques, wrong suffixes, missing articles and odd word order in Hungarian text
 
 ## Language models
 
